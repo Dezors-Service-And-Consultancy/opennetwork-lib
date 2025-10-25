@@ -1,4 +1,5 @@
 # OpenNetwork (opennetwork)
+***Visit https://opennetwork.dezors.com***
 
 A tiny developer suite for MLOps-oriented model authoring and loading. It lets you:
 
@@ -6,7 +7,7 @@ A tiny developer suite for MLOps-oriented model authoring and loading. It lets y
 - `opennetwork.getmodel("model.json")` — load a JSON graph into a **Keras Functional** model.  
 - `opennetwork.init()` — quickstart banner.
 
-> Default Playground: https://opensparrow.netlify.app/playground
+> Default Playground: https://opennetwork.dezors.com/playground
 
 ## Install
 
@@ -69,4 +70,14 @@ opennetwork getmodel path/to/model.json
 
 ## License
 
-MIT
+Apache 2.0
+
+Under OpenNetwork @ Dezors 2025.
+
+https://dezors.com - for more 
+
+# Social Link 
+
+https://x.com/DezorsTweets
+https://www.linkedin.com/company/dezors 
+https://github.com/Dezors-Service-And-Consultancy/

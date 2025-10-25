@@ -1,0 +1,6 @@
+
+[keras]
+tensorflow>=2.12
+
+[webview]
+pywebview>=4.0

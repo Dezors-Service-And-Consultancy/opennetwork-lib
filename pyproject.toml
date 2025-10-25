@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "opennetwork"
-version = "0.2.0"
+version = "0.3.0"
 description = "OpenNetwork Dev Suite: JSON->Keras model builder + Playground webview"
 readme = "README.md"
 license = { text = "Apache Software License (Apache-2.0)" }

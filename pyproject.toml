@@ -7,13 +7,13 @@ name = "opennetwork"
 version = "0.2.0"
 description = "OpenNetwork Dev Suite: JSON->Keras model builder + Playground webview"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "Apache Software License (Apache-2.0)" }
 requires-python = ">=3.9"
 authors = [{ name = "Anomitra Sarkar", email = "anomitrasarkar05@gmail.com" }]
 keywords = ["mlops", "deep-learning", "tensorflow", "keras", "model-builder", "OpenNetwork"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: Apache Software License (Apache-2.0)",
     "Operating System :: OS Independent"
 ]
 

@@ -1,12 +1,12 @@
 Metadata-Version: 2.4
 Name: opennetwork
-Version: 0.2.0
+Version: 0.3.0
 Summary: OpenNetwork Dev Suite: JSON->Keras model builder + Playground webview
 Author-email: Anomitra Sarkar <anomitrasarkar05@gmail.com>
-License: MIT
+License: Apache Software License (Apache-2.0)
 Keywords: mlops,deep-learning,tensorflow,keras,model-builder,OpenNetwork
 Classifier: Programming Language :: Python :: 3
-Classifier: License :: OSI Approved :: MIT License
+Classifier: License :: OSI Approved :: Apache Software License
 Classifier: Operating System :: OS Independent
 Requires-Python: >=3.9
 Description-Content-Type: text/markdown

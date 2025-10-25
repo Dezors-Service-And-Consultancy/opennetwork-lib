@@ -13,7 +13,7 @@ authors = [{ name = "Anomitra Sarkar", email = "anomitrasarkar05@gmail.com" }]
 keywords = ["mlops", "deep-learning", "tensorflow", "keras", "model-builder", "OpenNetwork"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: Apache Software License (Apache-2.0)",
+    "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent"
 ]
 
